@@ -1,0 +1,21 @@
+[submodule "Ansible/jni/mtproto-engine"]
+	path = Ansible/jni/mtproto-engine
+	url = https://github.com/ansible-ios/as-mtproto-engine.git
+[submodule "Ansible/jni/tinyasr"]
+	path = Ansible/jni/tinyasr
+	url = https://github.com/ansible-ios/as-tinyasr.git
+[submodule "Ansible/jni/tinylid"]
+	path = Ansible/jni/tinylid
+	url = https://github.com/ansible-ios/as-tinylid.git
+[submodule "Ansible/jni/twidget/nova"]
+	path = Ansible/jni/twidget/nova
+	url = https://github.com/ansible-ios/as-nova-safe.git
+[submodule "Ansible/jni/third_party/sframe"]
+	path = Ansible/jni/third_party/sframe
+	url = https://github.com/ansible-ios/as-sframe.git
+[submodule "Ansible/jni/third_party/sqlite"]
+	path = Ansible/jni/third_party/sqlite
+	url = https://github.com/ansible-ios/as-sqlite.git
+[submodule "Ansible_Modules/jlatexmath"]
+	path = Ansible_Modules/jlatexmath
+	url = https://github.com/ansible-ios/as-jlatexmath-android.git
